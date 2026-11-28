@@ -1,6 +1,6 @@
 cask "llama-cu" do
-  version "0.5.0"
-  sha256 "3a935644de030ba91f7f1c32f665ddfcd5a9e27c5c40dba2c630d8abf0bfa041"
+  version "0.6.0"
+  sha256 "245842ddbbab464820b7341f4c878409a171a2696d4bf1394771e9c8243c3c41"
 
   url "https://github.com/rselbach/llama-cu/releases/download/v#{version}/llama-cu-#{version}-macos-arm64.zip"
   name "llama-cu"
