@@ -1,6 +1,6 @@
 cask "scimtest-desktop" do
-  version "3.5.0"
-  sha256 "0c93f2f7b0d00ff235ae3f8c3ecb32990c8b62b9ff9d3ab3bffbc85532ec3d42"
+  version "3.5.1"
+  sha256 "a810a58ed015b9c4daa0ced2944f04b7df7e96c783751bf0f15e8cc310f99220"
 
   url "https://github.com/rselbach/scimtest/releases/download/v#{version}/scimtest-desktop_#{version}_arm64.dmg"
   name "scimtest"
@@ -10,7 +10,7 @@ cask "scimtest-desktop" do
   auto_updates true
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "scimtest.app"
 end
