@@ -1,6 +1,6 @@
 cask "scimtest-desktop" do
-  version "4.5.1"
-  sha256 "164146f1133e8b6aff1bd004652c0e3b04b24fcc44a20e7f990ddbb9cdf7f876"
+  version "4.5.2"
+  sha256 "d6df41c5a8524237352bf4f929a43804014b925b7a5ce6831d7077d5490b1c40"
 
   url "https://github.com/rselbach/scimtest/releases/download/v#{version}/scimtest-desktop_#{version}_arm64.dmg"
   name "scimtest"
